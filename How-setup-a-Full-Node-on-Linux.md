@@ -3,6 +3,7 @@
 `sudo apt update && sudo apt -y upgrade && sudo apt -y autoremove`
 
 **Install .Net**
+
 `curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microsoft.gpg`
 `sudo mv microsoft.gpg /etc/apt/trusted.gpg.d/microsoft.gpg`
 `sudo sh -c 'echo "deb [arch=amd64] https://packages.microsoft.com/repos/microsoft-ubuntu-xenial-prod xenial main" > /etc/apt/sources.list.d/dotnetdev.list'`
@@ -11,12 +12,14 @@
 `sudo apt-get install dotnet-sdk-2.1.103`
 
 **Clone the repo**
+
 `git clone https://github.com/spartacrypt/Redstone.git  `
 `#git clone https://github.com/thecrypt0hunter/Redstone.git`
 `cd Redstone`
 `git submodule update --init --recursive`
 
 **You can test in by running this command**
+
 `cd ~/Redstone/src/Redstone/Redstone.RedstoneD`
 `dotnet run -testnet -mine -mineaddress="wallet address"`
 
@@ -36,6 +39,7 @@
 `#addnode=35.176.127.127`
 
 **Make startup file**
+
 `sudo nano ~/redstoned`
 
 `#!/bin/bash`
@@ -45,6 +49,7 @@
 
 
 **#Setup as a service#**
+
 `sudo nano /etc/systemd/system/redstoned@root.service`
 
 `[Unit]`
@@ -67,12 +72,15 @@
 `sudo systemctl start redstoned@root`
 
 **#Check its working then ctrl-c#**
+
 `sudo journalctl -f -u redstoned@root`
 
 **#If you need to restart the service#**
+
 `sudo service redstoned@root restart`
 
 **#Here's an upgrade script#**
+
 `sudo nano ~/upgrade`
 
 `#!/bin/bash`
