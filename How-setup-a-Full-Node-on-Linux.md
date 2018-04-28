@@ -1,4 +1,4 @@
-#Make Sure everything is up to date#
+##Make Sure everything is up to date##
 
 `sudo apt update && sudo apt -y upgrade && sudo apt -y autoremove`
 
