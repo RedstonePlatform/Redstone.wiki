@@ -27,8 +27,8 @@
 `sudo nano ~/.stratisnode/redstone/RedstoneTest/redstone.conf`
 
 `#----`
-`rpcuser=redstone`
-`rpcpassword=gTYH8ienovuDwzIKE75`
+`rpcuser=redstoneuser`
+`rpcpassword=longpassword`
 `#rpcallowip=127.0.0.1`
 `#----`
 `listen=1`
@@ -45,7 +45,7 @@
 `#!/bin/bash`
 `export DOTNET_CLI_TELEMETRY_OPTOUT=1`
 `cd /home/ubuntu/Redstone/src/Redstone/Redstone.RedstoneD`
-`dotnet run -testnet -mine -mineaddress="TNd62DUQEHztwgScvkPvbE2uWdkvCYcsw7"`
+`dotnet run -testnet -mine -mineaddress="walletaddress"`
 
 
 **#Setup as a service#**
