@@ -1,1 +1,1 @@
-Welcome to the Redstone wiki!
+Welcome to the Redstone Node wiki!
