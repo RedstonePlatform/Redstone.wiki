@@ -6,39 +6,21 @@
 
 [Link to Microsoft download page.](https://dotnet.microsoft.com/download/linux-package-manager/ubuntu16-04/sdk-current)
 
-`wget -q https://packages.microsoft.com/config/ubuntu/16.04/packages-microsoft-prod.deb`
-`sudo dpkg -i packages-microsoft-prod.deb`
-`sudo apt-get install apt-transport-https`
-`sudo apt-get update`
-`sudo apt-get install dotnet-sdk-2.2`
+`wget -q https://packages.microsoft.com/config/ubuntu/16.04/packages-microsoft-prod.deb`\
+`sudo dpkg -i packages-microsoft-prod.deb`\
+`sudo apt-get install apt-transport-https`\
+`sudo apt-get update`\
+`sudo apt-get install dotnet-sdk-2.2`\
 
 **Clone the repo**
 
-`git clone https://github.com/RedstonePlatform/Redstone.git`
+`git clone https://github.com/RedstonePlatform/Redstone.git`\
 `cd Redstone`\
-`git submodule update --init --recursive`
-
 
 **You can test in by running this command**
 
-`cd ~/Redstone/src/Redstone/Redstone.RedstoneD`\
+`cd ~/Redstone/src/Redstone/Programs/Redstone.RedstoneFullNodeD`\
 `dotnet run -testnet -mine -mineaddress="wallet address"`
-
-**Setup the config file**
-
-`sudo nano ~/.stratisnode/redstone/RedstoneTest/redstone.conf`
-
-`#----`\
-`rpcuser=redstoneuser`\
-`rpcpassword=longpassword`\
-`#rpcallowip=127.0.0.1`\
-`#----`\
-`listen=1`\
-`server=1`\
-`daemon=1`\
-`maxconnections=64`\
-`#----`\
-`#addnode=35.176.127.127`
 
 **Make startup file**
 
@@ -46,9 +28,8 @@
 
 `#!/bin/bash`\
 `export DOTNET_CLI_TELEMETRY_OPTOUT=1`\
-`cd /home/ubuntu/Redstone/src/Redstone/Redstone.RedstoneD`\
+`cd ~/src/Redstone/Programs/Redstone.RedstoneFullNodeD`\
 `dotnet run -testnet -mine -mineaddress="walletaddress"`\
-
 
 **#Setup as a service#**
 
@@ -56,7 +37,7 @@
 
 `[Unit]`\
 `Description=redstoned`\
-`After=network.target`\
+`After=network-online.target`\
 \
 `[Service]`\
 `Type=simple`\
