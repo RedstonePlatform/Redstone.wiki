@@ -1,20 +1,20 @@
-**Make Sure everything is up to date**
+**Make sure everything is up to date**
 
 `sudo apt update && sudo apt -y upgrade && sudo apt -y autoremove`
 
 **Install .Net**
 
-`curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microsoft.gpg`\
-`sudo mv microsoft.gpg /etc/apt/trusted.gpg.d/microsoft.gpg`\
-`sudo sh -c 'echo "deb [arch=amd64] https://packages.microsoft.com/repos/microsoft-ubuntu-xenial-prod xenial main" > /etc/apt/sources.list.d/dotnetdev.list'`\
-`sudo apt-get install apt-transport-https`\
-`sudo apt-get update`\
-`sudo apt-get install dotnet-sdk-2.1.103`
+[Link to Microsoft download page.](https://dotnet.microsoft.com/download/linux-package-manager/ubuntu16-04/sdk-current)
 
+`wget -q https://packages.microsoft.com/config/ubuntu/16.04/packages-microsoft-prod.deb`
+`sudo dpkg -i packages-microsoft-prod.deb`
+`sudo apt-get install apt-transport-https`
+`sudo apt-get update`
+`sudo apt-get install dotnet-sdk-2.2`
 
 **Clone the repo**
 
-`git clone https://github.com/spartacrypt/Redstone.git`\
+`git clone https://github.com/RedstonePlatform/Redstone.git`
 `cd Redstone`\
 `git submodule update --init --recursive`
 
