@@ -1,1 +1,0 @@
-If you just want an automated script to install a Redstone Node then [click here!]( https://raw.githubusercontent.com/RedstonePlatform/Redstone/master/Scripts/README.MD)
