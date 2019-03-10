@@ -1,4 +1,4 @@
-# Welcome to the Redstone Node wiki
+# Redstone Node - FAQ
 
 ## About Staking
 
