@@ -2,12 +2,28 @@
   "menu": {
     "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
     "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
-    "category-1": "{{{subitems}}}\n"
+    "category-1": "([![Redstone Platform](https://www.redstoneplatform.com)\n\n{{{subitems}}}\n)"
   },
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+    "1-Frequently-asked-questions.md"
+    "2-Official-Links.md"
+    "3-Redstone-Core-Wallet.md"
+    "3-Redstone-Core-Wallet:-How-to-setup-staking-using-the-core-wallet.md"
+    "4-Raspberry-Pi.md"
+    "4-Raspberry-Pi:-How-to-re-flash-your-SD-Card-on-Raspberry-Pi.md"
+    "4-Raspberry-Pi:-Setup-a-full-node-on-a-Raspberry-Pi.md"
+    "5-Troubleshooting.md"
+    "5-Troubleshooting:-Updating-Wallet.md"
+    "5-Troubleshooting:-How-to-re-download-the-Redstoneblockchain.md"
+    "5-Troubleshooting:-How-to-re-sync-your-Redstone-Core-wallet.md"
+    "5-Troubleshooting:-How-to-refresh-your-Peers-File.md"
+    "5-Troubleshooting:-Open-Redstone-Port.md"
+    "6-Full-Node-setup-guides.md"
+    "6-Full-Node-setup-guides:-Automated-Redstone-Node-Installation.md"
+    "6-Full-Node-setup-guides:-How-to-setup-a-Full-Node-on-Ubuntu-16.04-manually.md"
+    "6-Full-Node-setup-guides:-How-to-Setup-a-Redstone-Servicenode.md"
     ]
   },
   "separator": ":-",
