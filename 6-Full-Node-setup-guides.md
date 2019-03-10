@@ -1,1 +1,0 @@
-* Full Node Setup Guides *
