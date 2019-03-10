@@ -6,7 +6,7 @@
 
 You can enable staking after your wallet has more than zero (0.00000001+) **XRD** that have matured in your wallet.
 
-Your **XR** matures inside your wallet by being confirmed inside multiple blocks with stake rewards, this process takes 50 confirmations and transfers take 500 confirmations.
+Your **XRD** matures inside your wallet by being confirmed inside multiple blocks with stake rewards, this process takes 50 confirmations and transfers take 500 confirmations.
 By enabling staking you are signalling to the Redstone network that you are allowing the network to use your device to create blocks.
 
 Your wallet must have at least one connection to the network to be notified of the block request.
